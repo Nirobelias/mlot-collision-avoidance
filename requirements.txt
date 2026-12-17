@@ -1,0 +1,8 @@
+numpy
+opencv-python-headless
+onnxruntime
+matplotlib
+pytest
+# Only for training:
+# torch
+# onnx
