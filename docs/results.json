@@ -1,0 +1,183 @@
+{
+  "note": "Simulation only. Not measured on a car.",
+  "network": {
+    "images": 3000,
+    "objects": 2165,
+    "correct": 0.9214780600461894,
+    "missed": 0.019861431870669747,
+    "false_alarms_per_100_images": 5.866666666666666,
+    "median_height_error": 0.0463270767667261,
+    "road_line_accuracy": [
+      0.9976666666666667,
+      0.9983333333333333
+    ],
+    "confusion": [
+      [
+        685,
+        2,
+        59,
+        27
+      ],
+      [
+        3,
+        671,
+        0,
+        2
+      ],
+      [
+        55,
+        8,
+        639,
+        14
+      ],
+      [
+        92,
+        31,
+        53,
+        0
+      ]
+    ],
+    "classes": [
+      "pedestrian",
+      "car",
+      "motorcycle",
+      "none"
+    ],
+    "pedestrian_calibration": {
+      "line": [
+        -1.7648170937720462,
+        108.38588480774999
+      ],
+      "pinhole_k": 1230.5154684437073
+    }
+  },
+  "braking": [
+    {
+      "delay_s": 0.797,
+      "speed": 0.3,
+      "runs": 12,
+      "stopped": 12,
+      "hit": 0,
+      "mean_gap_cm": 23.699167999999315,
+      "predicted_gap_cm": 24.94367841858569
+    },
+    {
+      "delay_s": 0.797,
+      "speed": 0.4,
+      "runs": 12,
+      "stopped": 12,
+      "hit": 0,
+      "mean_gap_cm": 13.759079999998661,
+      "predicted_gap_cm": 16.08209496637457
+    },
+    {
+      "delay_s": 0.797,
+      "speed": 0.5,
+      "runs": 12,
+      "stopped": 12,
+      "hit": 0,
+      "mean_gap_cm": 5.311968,
+      "predicted_gap_cm": 6.965773384960258
+    },
+    {
+      "delay_s": 0.797,
+      "speed": 0.6,
+      "runs": 12,
+      "stopped": 0,
+      "hit": 12,
+      "mean_gap_cm": null,
+      "predicted_gap_cm": -2.4052863256572294
+    },
+    {
+      "delay_s": 0.4,
+      "speed": 0.3,
+      "runs": 12,
+      "stopped": 12,
+      "hit": 0,
+      "mean_gap_cm": 35.399167999999285,
+      "predicted_gap_cm": 36.853678418585694
+    },
+    {
+      "delay_s": 0.4,
+      "speed": 0.4,
+      "runs": 12,
+      "stopped": 12,
+      "hit": 0,
+      "mean_gap_cm": 29.359079999998624,
+      "predicted_gap_cm": 31.96209496637456
+    },
+    {
+      "delay_s": 0.4,
+      "speed": 0.5,
+      "runs": 12,
+      "stopped": 12,
+      "hit": 0,
+      "mean_gap_cm": 24.811968000000007,
+      "predicted_gap_cm": 26.81577338496026
+    },
+    {
+      "delay_s": 0.4,
+      "speed": 0.6,
+      "runs": 12,
+      "stopped": 12,
+      "hit": 0,
+      "mean_gap_cm": 16.210720000000894,
+      "predicted_gap_cm": 21.414713674342778
+    },
+    {
+      "delay_s": 0.2,
+      "speed": 0.3,
+      "runs": 12,
+      "stopped": 12,
+      "hit": 0,
+      "mean_gap_cm": 41.39916799999923,
+      "predicted_gap_cm": 42.853678418585694
+    },
+    {
+      "delay_s": 0.2,
+      "speed": 0.4,
+      "runs": 12,
+      "stopped": 12,
+      "hit": 0,
+      "mean_gap_cm": 37.359079999998585,
+      "predicted_gap_cm": 39.962094966374565
+    },
+    {
+      "delay_s": 0.2,
+      "speed": 0.5,
+      "runs": 12,
+      "stopped": 12,
+      "hit": 0,
+      "mean_gap_cm": 34.811968,
+      "predicted_gap_cm": 36.81577338496026
+    },
+    {
+      "delay_s": 0.2,
+      "speed": 0.6,
+      "runs": 12,
+      "stopped": 12,
+      "hit": 0,
+      "mean_gap_cm": 28.21072000000092,
+      "predicted_gap_cm": 33.41471367434278
+    }
+  ],
+  "table2": [
+    {
+      "speed": 0.6,
+      "computed_m": 0.0459
+    },
+    {
+      "speed": 0.5,
+      "computed_m": 0.0319
+    },
+    {
+      "speed": 0.4,
+      "computed_m": 0.0204
+    },
+    {
+      "speed": 0.3,
+      "computed_m": 0.0115
+    }
+  ],
+  "paper_eq2_at_59px_cm": 49.8
+}
