@@ -4,7 +4,11 @@ A model car with one small camera that keeps its lane, judges how far away an ob
 
 **[Try it in your browser](https://nirobelias.github.io/eliashossen/lab.html#car)**
 
+![A model car on a test track with a toy pedestrian ahead](docs/cover.jpg)
+<sub>Illustration made with Gemini. Not a photograph of the paper's car.</sub>
+
 ![What the camera sees, with the network's estimates](docs/camera.png)
+<sub>Real output: generated 96x96 camera views with the network's estimates.</sub>
 
 This is a new, open implementation of the method in:
 
